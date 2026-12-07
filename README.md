@@ -122,7 +122,7 @@ The two methods agree on the broad structure, such as Champions and Potential Cu
 
 ### Segment Comparison Heatmap
 
-![SQL rule-based vs K-Means segmentation heatmap]("report/visualization/result/SQLRuleBasedvsK-MeansSegmentation.png")
+![SQL rule-based vs K-Means segmentation heatmap](report/visualization/result/SQLRuleBasedvsK-MeansSegmentation.png)
 
 *Each row shows how customers in a SQL rule-based segment are distributed across the five K-Means clusters (row percentages).*
 
