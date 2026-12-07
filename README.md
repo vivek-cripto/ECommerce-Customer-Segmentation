@@ -203,6 +203,4 @@ Run the cells in order, from top to bottom.
 ## Author
 
 **Vivek Rawat**
-B.Tech, Computer Science and Engineering
 
-GitHub: [vivek-cripto](https://github.com/vivek-cripto)
