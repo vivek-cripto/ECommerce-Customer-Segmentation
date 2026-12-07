@@ -120,6 +120,20 @@ Comparing the two segmentations on the same customers:
 
 The two methods agree on the broad structure, such as Champions and Potential Customers, but disagree on many boundary cases. Rule-based segments are easy to explain and act on. K-Means groups customers by feature similarity and can reveal patterns that fixed thresholds miss.
 
+### Segment Comparison Heatmap
+
+![SQL rule-based vs K-Means segmentation heatmap]("\report\visualization\result\SQLRuleBasedvsK-MeansSegmentation.png")
+
+*Each row shows how customers in a SQL rule-based segment are distributed across the five K-Means clusters (row percentages).*
+
+The heatmap shows where the two methods align and where they diverge:
+
+- **Champions** are mostly in K-Means cluster 3 (80.9%).
+- **Potential Customers** are mostly in cluster 2 (89.4%).
+- **At Risk** customers are concentrated in cluster 4 (49.7%), with the rest spread across clusters 0 to 3.
+- **Low Engagement Customers** fall mainly into clusters 0 (37.5%) and 4 (32.2%).
+- **Loyal Customers** are spread across clusters 1 (36.5%), 3 (36.2%), and 2 (23.0%).
+
 ## Technology Stack
 
 - **Database and SQL:** PostgreSQL, CTEs, window functions, joins, aggregations, views, Medallion architecture
